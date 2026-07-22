@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+
+    background: white;
+
+    width: 100%;
+
+    max-width: 700px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+h1 {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+
+}
+
+.input-section {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+.input-section input {
+
+    flex: 1;
+
+    min-width: 150px;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+}
+
+button {
+
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background-color: #667eea;
+
+    color: white;
+
+    font-size: 15px;
+
+}
+
+button:hover {
+
+    background-color: #4b5fc4;
+
+}
+
+.filter-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+#taskList {
+
+    list-style: none;
+
+}
+
+.task {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #f5f5f5;
+
+    padding: 15px;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+
+    gap: 10px;
+
+}
+
+.task-info {
+
+    flex: 1;
+
+}
+
+.task-title {
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #333;
+
+}
+
+.task-date {
+
+    font-size: 13px;
+
+    color: #777;
+
+    margin-top: 5px;
+
+}
+
+.completed .task-title {
+
+    text-decoration: line-through;
+
+    color: gray;
+
+}
+
+.actions {
+
+    display: flex;
+
+    gap: 5px;
+
+}
+
+.complete-btn {
+
+    background-color: #28a745;
+
+}
+
+.edit-btn {
+
+    background-color: #f0ad4e;
+
+}
+
+.delete-btn {
+
+    background-color: #dc3545;
+
+}
+
+@media (max-width: 600px) {
+
+    .task {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .actions {
+
+        width: 100%;
+
+    }
+
+    .actions button {
+
+        flex: 1;
+
+    }
+
+}
